@@ -24,7 +24,7 @@ const Nav = () => {
         <div className="flex items-center gap-30">
           <a
             href="/login"
-            className="font-montserrat text-lg leading-normal text-gray-800 font-bold max-lg:hidden"
+            className="font-montserrat rounded-full px-4 py-2 border text-lg leading-normal text-gray-700 max-lg:hidden"
           >
             Login/Sign Up
           </a>
